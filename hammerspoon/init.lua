@@ -16,7 +16,8 @@ local singleapps = {
     { 'f', 'Finder' },
     { 'g', 'Fork' },
     { 'o', 'Obsidian' },
-    { 'm', 'Microsoft Outlook' },
+    { 'm', 'Gmail' },
+    { 'r', 'Rex' },
     { 's', 'Slack' },
     { 'y', 'YouTube Music' },
     { 'z', 'Zed' }
